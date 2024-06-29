@@ -29,6 +29,13 @@ RESULT(s, a) returns the state resulting from performing action "**_a_**" in sta
 
 **Optimal sotution:** A solution that has the lowest path cost among all solutions.
 
+Node: is a data structure that keeps track of:
+* a state
+* a parent (node that generated this node)
+* an action (action applied to parent to get node)
+* a path cost (from initial state to node)
+
+
 
 
 
