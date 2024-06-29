@@ -25,6 +25,8 @@ RESULT(s, a) returns the state resulting from performing action "**_a_**" in sta
  * goal tets
  * path cost function.
 
+Solution: some sequence of actions that leads from the initial state to a goal state.
+
 
 
 
