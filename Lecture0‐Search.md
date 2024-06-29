@@ -12,6 +12,8 @@
 **Transition Model:** A description of what state results from performing any applicable action in any state.
 RESULT(s, a) returns the state resulting from performing action "**_a_**" in state "**_s_**"
 
+**State space:**  The set of all states reachable from the initial state by any sequence of actions.
+
 
 
 
