@@ -18,8 +18,7 @@ RESULT(s, a) returns the state resulting from performing action "**_a_**" in sta
 
 **Path cost:** numerical cost associated with a given path.
 
-Seartch Problems:
-
+**Seartch Problems:**
  * initial state
  * actions
  * transition model
