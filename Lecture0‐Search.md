@@ -25,9 +25,9 @@ RESULT(s, a) returns the state resulting from performing action "**_a_**" in sta
  * goal tets
  * path cost function.
 
-Solution: some sequence of actions that leads from the initial state to a goal state.
+**Solution:** some sequence of actions that leads from the initial state to a goal state.
 
-Optimal sotution: A solution that has the lowest path cost among all solutions.
+**Optimal sotution:** A solution that has the lowest path cost among all solutions.
 
 
 
