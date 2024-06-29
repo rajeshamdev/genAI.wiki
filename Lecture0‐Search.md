@@ -14,6 +14,19 @@ RESULT(s, a) returns the state resulting from performing action "**_a_**" in sta
 
 **State space:**  The set of all states reachable from the initial state by any sequence of actions.
 
+**Goal test:** A way to determine whether a give state is a goal state.
+
+**Path cost:** numerical cost associated with a given path.
+
+Seartch Problems:
+
+ * initial state
+ * actions
+ * transition model
+ * goal tets
+ * path cost function.
+
+
 
 
 
