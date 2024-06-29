@@ -1,1 +1,1 @@
-Coming up
+[Lecture 0 - Search](https://github.com/rajeshamdev/genAI/wiki/Lecture0%E2%80%90Search)
