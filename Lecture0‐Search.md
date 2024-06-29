@@ -10,7 +10,7 @@
 **Actions:** choices that can be made in any given state. ACTIONS(s) returns the set of actions that can be executed in state _s_.
 
 **Transition Model:** A description of what state results from performing any applicable action in any state.
-RESULT(s, a) returns the state resulting from performing acrion _a_ in state _s_
+RESULT(s, a) returns the state resulting from performing action "**_a_**" in state "**_s_**"
 
 
 
