@@ -29,11 +29,23 @@ RESULT(s, a) returns the state resulting from performing action "**_a_**" in sta
 
 **Optimal sotution:** A solution that has the lowest path cost among all solutions.
 
-Node: is a data structure that keeps track of:
+**Node:** is a data structure that keeps track of:
 * a state
 * a parent (node that generated this node)
 * an action (action applied to parent to get node)
 * a path cost (from initial state to node)
+
+**Frontier:** All of the nodes that we can explore next that we have not yet explored.
+
+**Approach**
+
+* start with a frontier that contains the initial state
+* Repeat:
+    * If the frontier is empty, then no solution
+    * Remove a node fro the frontier
+    * if the node contains the goal state, return the solution
+    * Expand node, add resulting nodes to the frontier
+
 
 
 
