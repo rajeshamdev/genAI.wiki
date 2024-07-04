@@ -50,8 +50,10 @@ RESULT(s, a) returns the state resulting from performing action "**_a_**" in sta
 
 
 
-**Depth First Search (DFS)**: Search algorithm that always expands the deepest node in the frontier. In this case, frontier is _**stack data struct**_ (which is LIFO).
+**Depth-First Search (DFS)**: Search algorithm that always expands the deepest node in the frontier. In this case, frontier is _**stack data struct**_ (which is LIFO).
 
+
+**Breadth-First Search (DFS)**: Search algorithm that always expands the shallowest node in the frontier. In this case, frontier is _**queue data struct**_ (which is FIFO).
 
 
 
