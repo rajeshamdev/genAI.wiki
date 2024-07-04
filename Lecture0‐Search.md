@@ -53,11 +53,20 @@ RESULT(s, a) returns the state resulting from performing action "**_a_**" in sta
 **Depth-First Search (DFS)**: Search algorithm that always expands the deepest node in the frontier. In this case, frontier is _**stack data struct**_ (which is LIFO).
 
 
-**Breadth-First Search (DFS)**: Search algorithm that always expands the shallowest node in the frontier. In this case, frontier is _**queue data struct**_ (which is FIFO).
+**Breadth-First Search (DFS)**: Search algorithm that always expands the shallowest node in the frontier. In this case, the frontier is _**queue data struct**_ (FIFO).
 
-**DFS Vs BFS:**
- * DFS will find a solution if the *_states_* space (num of nodes to be explored) is finite. Otherwise, it is going to be challenging.
- * BFS will explore more states which some times are unnecessary.
+**Two questions to ask on these algorithms**:
+1. Will it find the solution?
+1. Is it a good solution?
+
+**DFS**:
+ 1. DFS will find a solution if the *_states_* space (num of nodes to be explored) is finite.
+ 1. Not necessarily a good solution. DFS might find a solution that may not be optimal (so the path cost could be higher).
+
+**BFS**:
+ 1. DFS will explore more number of nodes
+ 1. Good solution. DFS might find an optimal solution (so the path cost could be lower).
+
 
 
 
