@@ -55,5 +55,11 @@ RESULT(s, a) returns the state resulting from performing action "**_a_**" in sta
 
 **Breadth-First Search (DFS)**: Search algorithm that always expands the shallowest node in the frontier. In this case, frontier is _**queue data struct**_ (which is FIFO).
 
+**DFS Vs BFS:**
+ * DFS will find a solution if the *_states_* space (num of nodes to be explored) is finite. Otherwise, it is going to be challenging.
+ * BFS will explore more states which some times are unnecessary.
+
+
+
 
 
