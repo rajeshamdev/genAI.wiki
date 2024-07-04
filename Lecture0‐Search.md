@@ -50,6 +50,7 @@ RESULT(s, a) returns the state resulting from performing action "**_a_**" in sta
 
 
 
+* Depth First Search (DFS): search algorithm that always expands the deepest node in the frontier.
 
 
 
