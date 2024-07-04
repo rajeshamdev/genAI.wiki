@@ -40,11 +40,13 @@ RESULT(s, a) returns the state resulting from performing action "**_a_**" in sta
 **Approach**
 
 * start with a frontier that contains the initial state
+* start with an empty explored set
 * Repeat:
     * If the frontier is empty, then no solution
-    * Remove a node fro the frontier
+    * Remove a node from the frontier
     * if the node contains the goal state, return the solution
-    * Expand node, add resulting nodes to the frontier
+    * Add node to the explored set
+    * Expand node, add resulting nodes to the frontier if they are not already in the frontier or the explored set.
 
 
 
